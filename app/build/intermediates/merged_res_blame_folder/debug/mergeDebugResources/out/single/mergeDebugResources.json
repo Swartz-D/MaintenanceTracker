@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_item_vehicle.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/item_vehicle.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_vehicle_detail.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_vehicle_detail.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/xml_file_paths.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_contacts.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_contacts.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_item_contact.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/item_contact.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_add_contact.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_add_contact.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_contact_list.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_contact_list.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_garage.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_garage.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_add_maintenance.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_add_maintenance.xml"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_add_vehicle.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_add_vehicle.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_activity_contact_detail.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/activity_contact_detail.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-debug-36:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.maintenancetracker.app-main-38:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-debug-36:/layout_item_maintenance.xml.flat",
+        "source": "/Users/dustin/.gradle/daemon/8.13/com.example.maintenancetracker.app-main-38:/layout/item_maintenance.xml"
+    }
+]

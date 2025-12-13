@@ -1,0 +1,178 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.maintenancetracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+12        android:name="com.example.maintenancetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.example.maintenancetracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:5:5-41:19
+18        android:name="com.example.maintenancetracker.MaintenanceApp"
+18-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:6:9-39
+19        android:allowBackup="true"
+19-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:7:9-35
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.12.0] /Users/dustin/.gradle/caches/8.13/transforms/789a4f3f827004ad9c1490b4b9a3f4ba/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+23        android:icon="@mipmap/ic_launcher"
+23-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:8:9-43
+24        android:label="@string/app_name"
+24-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:9:9-41
+25        android:roundIcon="@mipmap/ic_launcher_round"
+25-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:10:9-54
+26        android:supportsRtl="true"
+26-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:11:9-35
+27        android:testOnly="true"
+28        android:theme="@style/Theme.MaintenanceTracker" >
+28-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:12:9-56
+29        <activity
+29-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:15:9-20:20
+30            android:name="com.example.maintenancetracker.MainActivity"
+30-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:15:19-47
+31            android:exported="true" >
+31-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:15:48-71
+32            <intent-filter>
+32-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:16:13-19:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:17:17-69
+33-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:17:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:18:17-77
+35-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:18:27-74
+36            </intent-filter>
+37        </activity>
+38        <activity android:name="com.example.maintenancetracker.GarageActivity" />
+38-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:22:9-52
+38-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:22:19-49
+39        <activity android:name="com.example.maintenancetracker.AddVehicleActivity" />
+39-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:23:9-56
+39-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:23:19-53
+40        <activity android:name="com.example.maintenancetracker.VehicleDetailActivity" />
+40-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:24:9-59
+40-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:24:19-56
+41        <activity android:name="com.example.maintenancetracker.AddMaintenanceActivity" />
+41-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:25:9-60
+41-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:25:19-57
+42        <activity android:name="com.example.maintenancetracker.ContactsActivity" />
+42-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:26:9-54
+42-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:26:19-51
+43        <activity android:name="com.example.maintenancetracker.ContactListActivity" />
+43-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:27:9-57
+43-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:27:19-54
+44        <activity android:name="com.example.maintenancetracker.AddContactActivity" />
+44-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:28:9-56
+44-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:28:19-53
+45        <activity android:name="com.example.maintenancetracker.ContactDetailActivity" />
+45-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:29:9-59
+45-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:29:19-56
+46
+47        <provider
+48            android:name="androidx.core.content.FileProvider"
+48-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:32:13-62
+49            android:authorities="com.example.maintenancetracker.fileprovider"
+49-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:33:13-64
+50            android:exported="false"
+50-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:34:13-37
+51            android:grantUriPermissions="true" >
+51-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:35:13-47
+52            <meta-data
+52-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:36:13-38:54
+53                android:name="android.support.FILE_PROVIDER_PATHS"
+53-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:37:17-67
+54                android:resource="@xml/file_paths" />
+54-->/Users/dustin/Desktop/AndroidApp/MaintenanceTracker/app/src/main/AndroidManifest.xml:38:17-51
+55        </provider>
+56
+57        <service
+57-->[androidx.room:room-runtime:2.6.0] /Users/dustin/.gradle/caches/8.13/transforms/772c6fdf37a4b699c828b1a48685db4d/transformed/room-runtime-2.6.0/AndroidManifest.xml:24:9-28:63
+58            android:name="androidx.room.MultiInstanceInvalidationService"
+58-->[androidx.room:room-runtime:2.6.0] /Users/dustin/.gradle/caches/8.13/transforms/772c6fdf37a4b699c828b1a48685db4d/transformed/room-runtime-2.6.0/AndroidManifest.xml:25:13-74
+59            android:directBootAware="true"
+59-->[androidx.room:room-runtime:2.6.0] /Users/dustin/.gradle/caches/8.13/transforms/772c6fdf37a4b699c828b1a48685db4d/transformed/room-runtime-2.6.0/AndroidManifest.xml:26:13-43
+60            android:exported="false" />
+60-->[androidx.room:room-runtime:2.6.0] /Users/dustin/.gradle/caches/8.13/transforms/772c6fdf37a4b699c828b1a48685db4d/transformed/room-runtime-2.6.0/AndroidManifest.xml:27:13-37
+61
+62        <provider
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+63            android:name="androidx.startup.InitializationProvider"
+63-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+64            android:authorities="com.example.maintenancetracker.androidx-startup"
+64-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+65            android:exported="false" >
+65-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+66            <meta-data
+66-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+67-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+68                android:value="androidx.startup" />
+68-->[androidx.emoji2:emoji2:1.2.0] /Users/dustin/.gradle/caches/8.13/transforms/270b4b6d62eb1011c213aa69e36e3d27/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+69            <meta-data
+69-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/dustin/.gradle/caches/8.13/transforms/44802aa2c9e4f43b2b168302c621a8c8/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+70                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+70-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/dustin/.gradle/caches/8.13/transforms/44802aa2c9e4f43b2b168302c621a8c8/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+71                android:value="androidx.startup" />
+71-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/dustin/.gradle/caches/8.13/transforms/44802aa2c9e4f43b2b168302c621a8c8/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+72            <meta-data
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+73                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+74                android:value="androidx.startup" />
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+75        </provider>
+76
+77        <receiver
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+78            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+79            android:directBootAware="false"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+80            android:enabled="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+81            android:exported="true"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+82            android:permission="android.permission.DUMP" >
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+84                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+85            </intent-filter>
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+87                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+90                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+91            </intent-filter>
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+93                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/dustin/.gradle/caches/8.13/transforms/2b35e7851194a6c72d0cbf5461383f9c/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+94            </intent-filter>
+95        </receiver>
+96    </application>
+97
+98</manifest>

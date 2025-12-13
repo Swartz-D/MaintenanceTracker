@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_add_vehicle.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_add_vehicle.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_add_contact.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_add_contact.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_garage.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_garage.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/item_vehicle.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/item_vehicle.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_add_maintenance.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_add_maintenance.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_contact_list.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_contact_list.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/item_maintenance.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/item_maintenance.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_contact_detail.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_contact_detail.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_vehicle_detail.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_vehicle_detail.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/activity_contacts.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/activity_contacts.xml"
+    },
+    {
+        "merged": "com.example.maintenancetracker.app-mergeDebugResources-35:/layout/item_contact.xml",
+        "source": "com.example.maintenancetracker.app-main-38:/layout/item_contact.xml"
+    }
+]
