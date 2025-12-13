@@ -13,6 +13,7 @@ Android app for COP 4655 - tracks vehicle maintenance and automotive contacts.
 
 - **Garage**: Add/edit/delete vehicles, view details, update mileage
 - **Maintenance**: Log maintenance records with date, issue, cost, notes
+## Currently Non-Functional
 - **Contacts**: Store mechanics, dealers, junk yards with full contact info
 - **Export**: Share maintenance records as CSV
 
